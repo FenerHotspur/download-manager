@@ -19,3 +19,9 @@ Klasörde `portable.txt` varsa tüm veri program klasöründeki `veri` içinde k
 
 ## Dosyalar
 `engine.py` motor · `app.py` arayüz · `server.py` Chrome köprüsü · `tray.py` tepsi · `araclar.py` yt-dlp/ffmpeg kurulumu · `converter.py` dönüştürücü
+
+## Handover documentation
+Start with **AI_HANDOVER.md**. Also: PROJECT_STATUS.md · ARCHITECTURE.md · BUILD_INSTRUCTIONS.md · TESTING.md · DEVELOPMENT_GUIDE.md · ROADMAP.md · CHANGELOG.md · CONTRIBUTING.md.
+
+Licence: all rights reserved by the owner (FenerHotspur) unless a file says otherwise. Private repository.
+
