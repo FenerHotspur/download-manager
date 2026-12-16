@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+ body{font:13px Segoe UI,Arial,sans-serif;width:420px;margin:0;padding:10px;color:#202124}
+ h1{font-size:15px;margin:0 0 8px} h2{font-size:12px;margin:10px 0 4px;color:#5f6368;text-transform:uppercase;letter-spacing:.04em}
+ .durum{padding:6px 8px;border-radius:6px;margin-bottom:8px}
+ .ok{background:#e6f4ea;color:#137333}.kotu{background:#fce8e6;color:#a50e0e}
+ .satir{display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid #eee}
+ .satir .ad{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .etiket{font-size:11px;background:#e8f0fe;color:#1967d2;border-radius:4px;padding:1px 5px}
+ .bar{height:4px;background:#e0e0e0;border-radius:2px;overflow:hidden;margin-top:2px}.bar i{display:block;height:100%;background:#1a73e8}
+ button{cursor:pointer;border:1px solid #dadce0;background:#fff;border-radius:6px;padding:3px 8px}
+ button.ana{background:#1a73e8;color:#fff;border-color:#1a73e8}
+ input[type=text],textarea,select,input[type=number]{box-sizing:border-box;padding:4px;margin:2px 0}
+ input[type=text],textarea{width:100%}
+ .bos{color:#5f6368;padding:6px 0}.sat{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:4px 0}
+ details{margin-top:8px}
+</style></head><body>
+<h1>İndirme Yöneticisi</h1>
+<div id="durum" class="durum kotu">Bağlanıyor…</div>
+<div id="anahtarKutu" hidden>
+  <div>Uygulamada <b>⚙ Ayarlar › Chrome eklenti anahtarı</b> alanındaki anahtarı yapıştır:</div>
+  <input id="anahtar" type="text" placeholder="anahtar"><button id="kaydet" class="ana">Kaydet</button>
+</div>
+<h2>Aktif indirmeler</h2><div id="aktif"><div class="bos">—</div></div>
+<div class="sat"><button id="hepsiDur">⏸ Hepsini duraklat</button><button id="hepsiBasla">▶ Hepsini başlat</button></div>
+<h2>Bu sayfa</h2>
+<div class="sat">Kalite: <select id="kalite"><option value="en_iyi">En iyi</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option><option value="ses">Sadece ses (mp3)</option></select>
+ <label><input type="checkbox" id="altyazi"> altyazı</label></div>
+<div class="sat"><button id="sayfa" class="ana">Videoyu indir (yt-dlp)</button><button id="liste">Oynatma listesi</button><button id="baglanti">Dosya bağlantıları…</button></div>
+<div id="baglantilar"></div>
+<h2>Yakalanan medya</h2><div id="medya"></div>
+<details><summary>Ayarlar</summary>
+ <div class="sat"><label><input type="checkbox" id="yakala"> Chrome indirmelerini devral</label></div>
+ <div class="sat">Şundan küçükse Chrome indirsin: <input type="number" id="minmb" min="0" style="width:60px"> MB</div>
+ <div>Devralma dışı siteler (her satıra bir alan adı):</div><textarea id="haric" rows="3" placeholder="banka.com.tr"></textarea>
+ <div class="bos">Kısayol: <b>Alt+D</b> açık sayfayı indirir (chrome://extensions/shortcuts).</div>
+</details>
+<script src="popup.js"></script>
+</body></html>

@@ -1,0 +1,21 @@
+# İndirme Yöneticisi (sıfırdan yazıldı)
+
+Parçalı (çoklu bağlantılı), duraklat/devam eden, kuyruklu indirme yöneticisi + Chrome eklentisi + dönüştürücü.
+
+Başlatmak için: `Baslat.cmd` (ya da Portable sürümde `IndirmeYoneticisi.exe`).
+
+## Özellikler
+- Ekle / Panodan ekle / Panoyu izle. Her dosya 8 parçaya bölünür, aynı anda 3 dosya iner (Ayarlar).
+- Duraklat/Devam; program kapansa bile kaldığı yerden devam eder.
+- Bitince türe göre klasörleme (Videolar, Müzik, Belgeler…), bildirim, sistem tepsisi, Windows'la açılma.
+- Video siteleri: Ayarlar → yt-dlp "Kur" (resmi yt-dlp.exe). Görüntü+ses birleştirme ve dönüştürme için ffmpeg "Kur".
+- 🔄 Dönüştür: MP4, MKV, MP3, M4A, WAV, GIF.
+- Chrome eklentisi: `Chrome-Eklentisi` klasörü (chrome://extensions → Geliştirici modu → Paketlenmemiş öğe yükle).
+  Kalite seçimi, videonun üstünde İndir düğmesi, popup'tan duraklat/devam, oynatma listesi, altyazı, dosya bağlantıları, Alt+D.
+
+## Taşınabilir sürüm
+`Exe-Yap.cmd` çift tıkla → `Portable\IndirmeYoneticisi\IndirmeYoneticisi.exe` ve `Indirme-Yoneticisi-Portable.zip` oluşur.
+Klasörde `portable.txt` varsa tüm veri program klasöründeki `veri` içinde kalır.
+
+## Dosyalar
+`engine.py` motor · `app.py` arayüz · `server.py` Chrome köprüsü · `tray.py` tepsi · `araclar.py` yt-dlp/ffmpeg kurulumu · `converter.py` dönüştürücü

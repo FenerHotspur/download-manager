@@ -1,0 +1,8 @@
+﻿Zaman: 11/23/2026 22:52:19
+Port 19876 dinleyen: PID 20032 pythonw basladi 11/23/2026 22:52:09
+server.py son degisiklik: 11/23/2026 22:42:58
+server.py icinde 'return "-"' var mi: False
+Anahtar uzunlugu: 32
+Origin yok + dogru anahtar: HTTP 403
+Origin eklenti + dogru anahtar: HTTP 200
+Origin eklenti + yanlis anahtar: HTTP 401
